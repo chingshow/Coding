@@ -5,3 +5,4 @@
 | # | 日期 | 題目 | 筆記本 |
 |---|---|---|---|
 | 1 | 2026-12-24 | 用 gradient descent 找最小值 | [01_gradient-descent](deep-learning/01_gradient-descent.ipynb) |
+| 2 | 2026-12-25 | 把字串反過來（LeetCode 344） | [02_two-pointers_reverse-string](leetcode/02_two-pointers_reverse-string.ipynb) |
