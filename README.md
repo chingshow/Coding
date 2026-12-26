@@ -6,3 +6,4 @@
 |---|---|---|---|
 | 1 | 2026-12-24 | 用 gradient descent 找最小值 | [01_gradient-descent](deep-learning/01_gradient-descent.ipynb) |
 | 2 | 2026-12-25 | 把字串反過來（LeetCode 344） | [02_two-pointers_reverse-string](leetcode/02_two-pointers_reverse-string.ipynb) |
+| 3 | 2026-12-26 | 線性回歸：MSE 與 w、b 的斜率 | [03_linear-regression_mse-gradient](deep-learning/03_linear-regression_mse-gradient.ipynb) |
