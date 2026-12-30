@@ -10,3 +10,4 @@
 | 4 | 2026-12-27 | 找出加起來剛好的兩個數（LeetCode 167） | [04_two-pointers_two-sum-ii](leetcode/04_two-pointers_two-sum-ii.ipynb) |
 | 5 | 2026-12-28 | 線性回歸加上 epoch 與 mini-batch | [05_linear-regression_mini-batch](deep-learning/05_linear-regression_mini-batch.ipynb) |
 | 6 | 2026-12-29 | 正著念、倒著念都一樣嗎（LeetCode 125） | [06_two-pointers_valid-palindrome](leetcode/06_two-pointers_valid-palindrome.ipynb) |
+| 7 | 2026-12-30 | 不看答案，重寫線性回歸 | [07_linear-regression_rewrite](deep-learning/07_linear-regression_rewrite.ipynb) |
